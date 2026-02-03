@@ -1,14 +1,14 @@
-﻿using Application.Features.Brands.Commands.CreateBrand;
+﻿using Application.Features.Brands.Commands.Create;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
-namespace WebApplication1.Controllers
+namespace WebApi.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
     public class BrandsController : ControllerBase
     {
         [HttpPost]
-        public async Task<IActionResult> Add([FromBody] CreateBrandCommand createBrandCommand)
+        public async Task<IActionResult> Add([FromBody] CreateCommandBrand createCommandBrand)
     }
 }
